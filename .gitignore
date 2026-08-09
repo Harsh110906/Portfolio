@@ -1,0 +1,12 @@
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node / Build artifacts (if any tools are used in future)
+node_modules/
+.vercel
+dist/
+build/
+.env*
+.vscode/
